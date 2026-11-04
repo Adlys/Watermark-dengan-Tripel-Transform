@@ -74,14 +74,14 @@ Serangan dapat diaktifkan atau dinonaktifkan dengan mengubah kamus `serangan` pa
 
 | Serangan | PSNR (dB) | NCC | CC |
 |---|---|---|---|
-| Tanpa serangan | | | |
-| Salt & pepper | | | |
-| Gaussian noise | | | |
-| JPEG Q=25 | | | |
-| Median filter | | | |
-| Unsharp filter | | | |
-| Blur disk | | | |
-| Crop | | | |
+| Tanpa serangan| 42.9660 | 1.0000 | 1.0000 |
+| Salt & pepper | 25.3557 | 0.9889 | 0.9505 |
+| Gaussian noise| 23.0208 | 1.0000 | 0.9093 |
+| JPEG Q=25     | 30.4560 | 1.0000 | 0.9956 |
+| Median filter | 28.4773 | 1.0000 | 1.0000 |
+| Unsharp filter| 19.8972 | 0.9453 | 0.6882 |
+| Blur disk     | 25.9083 | 0.9900 | 0.9505 |
+| Crop          | 14.1895 | 0.9854 | 0.8727 |
 
 Tambahkan juga tangkapan layar dari jendela grafik hasil (citra asli, hasil watermark, dan watermark hasil ekstraksi) di folder `images/` lalu tautkan di sini:
 
