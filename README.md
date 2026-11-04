@@ -1,6 +1,6 @@
-# Image Watermarking DCT-DWT-SVD (Konversi MATLAB ke Python)
+# Image Watermarking DCT-DWT-SVD 
 
-Implementasi **watermarking citra digital** berbasis kombinasi **DCT (Discrete Cosine Transform)**, **DWT (Discrete Wavelet Transform)**, dan **SVD (Singular Value Decomposition)**. Proyek ini mengonversi kode MATLAB menjadi Python (OpenCV, NumPy, PyWavelets, Matplotlib), lalu menambahkan pengujian ketahanan terhadap berbagai serangan.
+Implementasi **watermarking citra digital** berbasis kombinasi **DCT (Discrete Cosine Transform)**, **DWT (Discrete Wavelet Transform)**, dan **SVD (Singular Value Decomposition)**.  (OpenCV, NumPy, PyWavelets, Matplotlib), lalu menambahkan pengujian ketahanan terhadap berbagai serangan.
 
 ## Ringkasan
 
@@ -102,8 +102,6 @@ Tambahkan juga tangkapan layar dari jendela grafik hasil (citra asli, hasil wate
 ```
 
 ## Cara menjalankan
-
-Disarankan memakai Python **3.12 atau 3.13** (versi stabil). Pustaka seperti NumPy dan OpenCV belum tentu mendukung versi Python pra-rilis.
 
 ```bash
 # 1. (opsional) buat lingkungan virtual
